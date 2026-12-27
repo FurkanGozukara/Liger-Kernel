@@ -1,3 +1,69 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Liger Kernel: Efficient Triton Kernels for LLM Training
+
+**Triton kernels by LinkedIn that make Hugging Face language models train faster in less GPU memory, and the library that speeds up JoyCaption Beta One in our captioning app.**
+
+<a href="https://www.patreon.com/posts/118827960"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="All JoyCaption Apps: 1-Click Installers With Batch Captioning"></a>
+<a href="https://furkangozukara.com/apps/all-joycaption-apps-1-click-installers-with-batch-captioning/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=TW3MRdd0MV4"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[All JoyCaption Apps: 1-Click Installers With Batch Captioning](https://www.patreon.com/posts/118827960)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [linkedin/Liger-Kernel](https://github.com/linkedin/Liger-Kernel)
+
+Liger Kernel is an open source project by LinkedIn. It replaces common parts of a language model, such as normalization, activation and loss functions, with Triton kernels that run faster and need less GPU memory.
+
+The SECourses JoyCaption apps apply it to the language model of JoyCaption Beta One, and the Ultimate Image Captioner Pro installer sets it up on Windows and Linux. The one SECourses change in this fork edits the dependency list in `setup.py`.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=TW3MRdd0MV4"><img src="https://img.youtube.com/vi/TW3MRdd0MV4/maxresdefault.jpg" width="100%" alt="Ideogram 4 JSON Prompts Made Easy: Recreate Any Image Locally in SwarmUI and ComfyUI"></a><br><a href="https://www.youtube.com/watch?v=TW3MRdd0MV4"><b>Ideogram 4 JSON Prompts Made Easy: Recreate Any Image Locally in SwarmUI and ComfyUI</b></a><br><a href="https://furkangozukara.com/videos/run-ideogram-4-on-your-own-pc-recreate-any-image-with-perfect-json/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [All JoyCaption Apps: 1-Click Installers With Batch Captioning](https://furkangozukara.com/apps/all-joycaption-apps-1-click-installers-with-batch-captioning/): JoyCaption in four improved Gradio apps: Pre-Alpha, Alpha One, Alpha Two and the newest, fastest Joy Caption Beta One, all with batch and multi-GPU captioning.
+- [Image Captioning for LoRA Training: Qwen3-VL vs JoyCaption](https://furkangozukara.com/guides/image-captioning-for-lora-training/): When a trigger word beat captions in our trainings, a CPU-tested free batch captioner, Qwen3-VL vs JoyCaption captions side by side, and Ideogram 4 JSON.
+- [Captioning, Dataset and Image Processing Tools](https://furkangozukara.com/topics/dataset-tools/): Prepare training data and process images: JoyCaption and Qwen VL captioners, caption editor, batch cropping and resizing, similarity sorting, duplicate finder and class image datasets.
+- [How to Fix CUDA and C++ Build Errors for Python AI Apps on Windows](https://furkangozukara.com/guides/fix-cuda-cpp-build-errors-python-ai-windows/): Fix CUDA and C++ build errors in Python AI apps on Windows: set up Visual Studio, MSVC, CUDA 13.1 and 12.9.1, cuDNN, Python and PATH order the right way.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ultimate Image Captioner Pro: Qwen3 VL & JoyCaption JSON Captioning](https://www.patreon.com/posts/162527725)**: Ultimate Image Captioner Pro writes JSON and text captions with Qwen3 VL 8B Instruct and Joy Caption models for Ideogram 4 JSON prompting and training. ([guide](https://furkangozukara.com/apps/ultimate-image-captioner-pro-qwen3-vl-joycaption-json-captioning/))
+- **[SECourses Video Captioner Pro: 1-Click Video, Image & Audio Captions](https://www.patreon.com/posts/168757767)**: SECourses Video Captioner Pro captions video, images and sound, transcribes speech with Whisper and builds training datasets using 21 checkpoint variants. ([guide](https://furkangozukara.com/apps/secourses-video-captioner-pro-1-click-video-image-audio-captions/))
+- **[Pre-Compiled Flash Attention & xFormers Wheels + CUDA Archs Guide](https://www.patreon.com/posts/159064759)**: Pre-compiled AI library wheels for Windows and Linux, such as Flash Attention 2.8.4 for Torch 2.11 and CUDA 13, built with the right CUDA archs for each GPU. ([guide](https://furkangozukara.com/apps/pre-compiled-flash-attention-xformers-wheels-cuda-archs-guide/))
+
+## ❓ Questions and answers
+
+**Which SECourses app uses Liger Kernel?**
+
+JoyCaption Beta One in the [All JoyCaption Apps post](https://www.patreon.com/posts/118827960) applies it when the library is installed. The installers for Windows, RunPod and Massed Compute are attached to that post.
+
+**What does Liger Kernel do for a captioning model?**
+
+It swaps layers of the Llama language model inside JoyCaption for faster Triton versions, so the model writes the same kind of captions with less waiting.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <a name="readme-top"></a>
 
 # Liger Kernel: Efficient Triton Kernels for LLM Training
